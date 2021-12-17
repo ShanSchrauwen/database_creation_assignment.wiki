@@ -7,7 +7,3 @@
 3. Create the logical Database design (respository)
 4. Create the database
 5. Test the data base
-
-
-
-### Step 1
